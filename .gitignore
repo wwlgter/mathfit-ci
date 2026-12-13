@@ -16,3 +16,7 @@ local.properties
 # 私有签名材料（.p7b 例外，CI 需要）
 *.p12
 *.key
+
+# 调试 Profile（绑定作者手表 UDID，不入库，避免泄露）
+certs/app.p7b
+certs/*.cer
