@@ -10,7 +10,7 @@ var LETTERS = ['A', 'B', 'C', 'D'];
 var SP = '\u3000';
 
 var OPT_NORMAL = '#18233d';
-var OPT_HL = '#124f49';
+var OPT_HL = '#173a52';
 var OPT_RIGHT = '#17573a';
 var OPT_WRONG = '#5c1a24';
 var OPT_DIM = '#101828';

@@ -56,7 +56,7 @@ jobs:
               FORCE_P7B_BUNDLE=1 node /tmp/sign/sign-app-to-hap.js "$app" certs/app.p7b "dist/${base}.hap"
             done
           else
-            echo "certs/app.p7b 不存在 → 交付未签名 .app（手表无法安装）"
+            echo "未放调试证书 → 只交付未签名 .app（用腕连手表助手等自动签名工具安装）"
             cp split/*.app dist/ 2>/dev/null || true
           fi
           ls -la dist/
@@ -71,6 +71,6 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: geopkfit-${{ github.run_number }}
+          name: mathfit-${{ github.run_number }}
           path: dist/
           if-no-files-found: error
