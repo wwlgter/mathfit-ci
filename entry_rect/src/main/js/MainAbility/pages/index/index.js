@@ -39,7 +39,7 @@ export default {
         sel: 0,
 
         tip: '',
-        subTitle: '离线题库 · 1000 题',
+        subTitle: '离线题库 · 1100 题',
         perRound: 10,
         bankText: '',
 

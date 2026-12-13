@@ -60,5 +60,5 @@ export function setExplain(v) {
 }
 
 export function bankTotal() {
-    return 1000;
+    return 1100;
 }
