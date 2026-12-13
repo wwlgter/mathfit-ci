@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "数学刷题"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "数学刷题"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "高考数学刷题：1000 道离线题，答完即出解析"
+    }
+  ]
+}
