@@ -18,7 +18,8 @@ jobs:
         uses: ErBWs/setup-ohos@v2
         with:
           version: 6.1.1.280
-          cache: true
+          # 本仓库开 cache 时 Setup 步骤会卡住（两次 60 分钟无进展），关掉换稳定
+          cache: false
 
       - name: Ensure toolchain on PATH
         run: |
