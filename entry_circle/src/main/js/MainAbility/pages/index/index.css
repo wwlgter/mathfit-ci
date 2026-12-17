@@ -121,6 +121,7 @@
 }
 
 .tleft {
+  width: 60%;
   height: 30px;
   display: flex;
   flex-direction: row;
@@ -330,9 +331,11 @@
 }
 
 .pkRow {
+  width: 88%;
   height: 30px;
   display: flex;
   flex-direction: row;
+  justify-content: center;
   align-items: center;
   margin-top: 8px;
 }
